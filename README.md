@@ -11,6 +11,7 @@ Agent-agnostic skills, installed with `npx skills`.
 | Skill | Does | Credit |
 |---|---|---|
 | `unslop` | Removes AI tells from a draft. Also shortens, tightens or gives alternatives. | Based on [blader/humanizer](https://github.com/blader/humanizer) and [raine/draftmux](https://github.com/raine/draftmux) |
+| `modern-web-guidance` | Gives the agent current web platform best practices from the Chrome team. | Placeholder for [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) |
 
 ## Contributing
 
