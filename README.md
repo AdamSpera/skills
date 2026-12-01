@@ -10,6 +10,7 @@ Agent-agnostic skills, installed with `npx skills`.
 
 | Skill | Does | Credit |
 |---|---|---|
+| `coding` | Writes the smallest complete change, with few dependencies, real tests and few comments. | Based on [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) and [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `unslop` | Removes AI tells from a draft. Also shortens, tightens or gives alternatives. | Based on [blader/humanizer](https://github.com/blader/humanizer), [raine/draftmux](https://github.com/raine/draftmux) and [pstack `unslop`](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) by Lauren Tan, via [Brey Rivera](https://github.com/breyr/skills) |
 | `modern-web-guidance` | Gives the agent current web platform best practices from the Chrome team. | Placeholder for [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) |
 
