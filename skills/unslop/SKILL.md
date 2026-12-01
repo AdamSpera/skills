@@ -40,6 +40,12 @@ The list starts with the strongest tells. Fix tells 1 to 5 when you see them onc
 14. **Writing about the document.** "This section explores...", "Welcome to X". Write the content.
 15. **Re-explaining what the reader knows.** Put the decision or the ask first.
 16. **Same rhythm.** Every sentence has the same length and shape. Mix short and long sentences.
+17. **Copula dodges.** "serves as", "stands as", "boasts", "features". Say "is" or "has".
+18. **False ranges.** "From X to Y" where X and Y are not on a real scale. List the items.
+19. **Abstract metaphor nouns.** substrate, paradigm, flywheel, north star, wedge, and figurative harness, surface, vector or primitive. Use the concrete word.
+20. **Filler and hedges.** "In order to" becomes "to". Delete "it is important to note that". One hedge at most.
+21. **Praise openers.** "You're absolutely right", "Great point". Respond directly.
+22. **Typography.** Use straight quotes. Spell out arrows (→) and shorthand.
 
 Do not change a pattern in quotes, titles or names, or where the writer clearly chose it.
 
@@ -49,7 +55,8 @@ Do not change a pattern in quotes, titles or names, or where the writer clearly 
 - Use one term for one thing. Do not change words only for variety.
 - Use active voice. Name who does the action.
 - Put one idea in each sentence.
-- Use short, common words.
+- Use short, common words. Write "use", not "utilize".
+- Cut any sentence that could appear unchanged in another project's docs.
 - If a phrase is still awkward, rewrite the full paragraph around its main point.
 - The final text is usually shorter than the input.
 - Informal text (chat, comments) is often human already. Leave slang, fragments and lowercase.
