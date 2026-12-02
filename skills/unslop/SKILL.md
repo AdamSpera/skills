@@ -35,7 +35,7 @@ The list starts with the strongest tells. Fix tells 1 to 5 when you see them onc
 9. **Inflation.** Ordinary facts are called key, pivotal or game-changing. Say what happened.
 10. **Shallow -ing tails.** ", highlighting the importance of..." Remove the tail or make it a full sentence.
 11. **Sales language and borrowed authority.** "Experts agree", "industry-leading". Remove it or give a source.
-12. **Decoration.** Bold labels on every item, Title Case Headings, emoji in headings or bullets. Use bold only where the reader must not miss it. One emoji in a casual post is fine.
+12. **Decoration.** Bold labels on every item, Title Case Headings, emoji in headings or bullets. Use bold only where the reader must not miss it.
 13. **Chatbot residue.** "Great question", "I hope this helps", "I hope this email finds you well", "I wanted to reach out", "As an AI", cutoff hedges. Remove all of it.
 14. **Writing about the document.** "This section explores...", "Welcome to X". Write the content.
 15. **Re-explaining what the reader knows.** Put the decision or the ask first.
