@@ -1,6 +1,6 @@
 ---
 name: coding
-description: Writes, edits, fixes, refactors and reviews code with the smallest complete change, few dependencies, real tests and few comments. Use for any task that writes or changes code, adds a package, or reviews a diff.
+description: Writes, edits, fixes, refactors, and reviews code in any language or area, such as web, applications, scripts, and infrastructure, with the smallest complete change, few dependencies, real tests, and few comments. Includes area guides, such as modern web, best practices, etc. Use for any task that writes or changes code, adds a package, or reviews a diff.
 ---
 
 # coding
@@ -73,6 +73,14 @@ Write a test for risky logic: a branch, a parser, money, security, data writes a
 - First make a check that fails on the bug (red). Then form a theory.
 - Find each caller of the code that you change. Fix the root cause once, in the shared code.
 - Keep the check as a regression test.
+
+## Other areas
+
+Use these when working on the relevant technologies or areas:
+
+| Name | Use case | Reference file |
+|---|---|---|
+| Modern web guidance | HTML, CSS, and front-end JavaScript | [modern-web-guidance.md](modern-web-guidance.md) |
 
 ## Before you report
 
