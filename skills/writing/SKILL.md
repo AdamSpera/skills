@@ -1,6 +1,6 @@
 ---
 name: writing
-description: Plain, direct writing for text that people read: commit messages, pull requests, READMEs, runbooks, MOPs, and other procedures, plus emails, chat or Slack messages, and summaries. Use it each time you write one, also in the middle of a coding task: before every git commit, including "commit this" or "save my work", when you draft or open a PR, when you update a README after a change, and when the user asks for a note or a message. Use it even when the user does not name the format.
+description: 'Plain, direct writing for text that people read: commit messages, pull requests, READMEs, runbooks, MOPs, and other procedures, plus emails, chat or Slack messages, and summaries. Use it each time you write one, also in the middle of a coding task: before every git commit, including "commit this" or "save my work", when you draft or open a PR, when you update a README after a change, and when the user asks for a note or a message. Use it even when the user does not name the format.'
 ---
 
 # writing
