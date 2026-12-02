@@ -84,6 +84,7 @@ Use these when working on the relevant technologies or areas:
 
 ## Before you report
 
+- For a commit message, a pull request, a README change, or a note about the change, use the writing skill if it is installed.
 - Run the check. Claim only what you saw pass. If you could not run it, say so.
 - Read your diff. Remove abstractions with one use, duplicated logic, functions that only pass a call through, unclear names and comment slop.
 - End with one or two lines: what you skipped, what you did not check, each new dependency and each risk.
