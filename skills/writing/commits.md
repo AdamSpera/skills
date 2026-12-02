@@ -1,5 +1,7 @@
 # Commit messages
 
+This applies each time you commit, also when the user only says "commit this" or "save my work".
+
 By default, write one line in the Conventional Commits format:
 
     <type>(<scope>): <what the change does>
