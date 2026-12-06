@@ -1,6 +1,6 @@
 ---
 name: coding
-description: Writes, edits, fixes, refactors, and reviews code in any language or area, such as web, applications, scripts, and infrastructure, with the smallest complete change, few dependencies, real tests, and few comments. Includes area guides, such as modern web, best practices, etc. Use for any task that writes or changes code, adds a package, or reviews a diff.
+description: Writes, edits, fixes, refactors, and reviews code in any language or area, such as web, applications, scripts, and infrastructure, with the smallest complete change, few dependencies, real tests, and few comments. Includes area guides, such as web. Use for any task that writes or changes code, adds a package, or reviews a diff.
 ---
 
 # coding
@@ -74,13 +74,14 @@ Write a test for risky logic: a branch, a parser, money, security, data writes a
 - Find each caller of the code that you change. Fix the root cause once, in the shared code.
 - Keep the check as a regression test.
 
-## Other areas
+## Areas
 
-Use these when working on the relevant technologies or areas:
+Check each question below, and load every guide that applies. Front-end work often needs more than one.
 
-| Name | Use case | Reference file |
-|---|---|---|
-| Modern web guidance | HTML, CSS, and front-end JavaScript | [modern-web-guidance.md](modern-web-guidance.md) |
+| Question | Load |
+|---|---|
+| Does the code run in a browser: HTML, CSS, or browser JavaScript? | [web.md](web.md) |
+| Does the change affect what a person sees, uses, or reads in an interface? | The `ui` skill, if it is installed |
 
 ## Before you report
 

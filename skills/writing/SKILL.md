@@ -62,4 +62,5 @@ The default voice is plain, direct, and calm.
 - Check each command, path, value, and expected result against the code or the system. Fix or remove what you cannot confirm.
 - Run the commands that you can. In your reply, say which commands you did not run.
 - Read the text as the reader. Remove each line that does not help them.
+- For text inside an interface, such as labels, buttons, and empty states, also use the `ui` skill if it is installed.
 - If the [unslop](https://raw.githubusercontent.com/AdamSpera/skills/refs/heads/main/skills/unslop/SKILL.md) skill is installed, use it on the prose.
