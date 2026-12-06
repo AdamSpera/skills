@@ -2,14 +2,14 @@
 
 # Skills
 
-Agent-agnostic skills for coding, writing, and whataver else.
+Agent-agnostic skills for coding, writing, and whatever else.
 
 ## Install
 
 Copy and paste this into your agent:
 
 ````text
-Install all skills from https://github.com/AdamSpera/skills globally for yourself: run `npx -y skills add AdamSpera/skills -g --agent <your-agent-name> -y`. If it fails and Node.js is installed, fix the cause and retry once, then stop and show me the error if it still fails. If Node.js is not installed, download the repo and copy each folder in its `skills/` folder, with all its files, into your global skills folder. Then check that each skill has a `SKILL.md`, and tell me what you installed, where, and if I need a new session.
+Install the skills from https://github.com/AdamSpera/skills globally for every coding agent on this computer. Run `env -i PATH="$PATH" HOME="$HOME" npx -y skills@latest add AdamSpera/skills -g -y`. Without the clean environment, the installer sees only the agent that runs it. If the command fails and Node.js is installed, fix the cause and try once more. If it fails again, stop and show me the error. If Node.js is not installed, download the repo. Copy each folder in its `skills/` folder into `~/.agents/skills/` and into the skills folder of each other agent you find, such as `~/.claude/skills/`. Then run `npx -y skills@latest list -g`. Tell me which skills it shows, and that they will be triggered automatically as needed.
 ````
 
 ## Content
@@ -22,4 +22,6 @@ Install all skills from https://github.com/AdamSpera/skills globally for yoursel
 
 ## Contributing
 
-Maintained by [Adam Spera](https://github.com/adamspera), with contributions from [Brey Rivera](https://github.com/breyr). Skills based on other creators' work are credited in the table above.
+Maintained by [Adam Spera](https://github.com/adamspera).
+
+The skills in this repository are adapted from the original sources listed in the table above.
