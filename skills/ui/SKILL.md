@@ -98,4 +98,4 @@ Check each item. Fix or remove each problem that you find.
 
 ## Related skills
 
-- For UI copy, also use a writing skill if one is installed, such as [writing](https://raw.githubusercontent.com/AdamSpera/skills/refs/heads/main/skills/writing/SKILL.md). For long prose, such as a landing page, also use [unslop](https://raw.githubusercontent.com/AdamSpera/skills/refs/heads/main/skills/unslop/SKILL.md) if it is installed.
+- For UI copy, also use a writing skill if one is installed, such as [writing](https://raw.githubusercontent.com/AdamSpera/skills/refs/heads/main/skills/writing/SKILL.md).
