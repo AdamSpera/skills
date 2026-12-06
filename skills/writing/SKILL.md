@@ -1,6 +1,6 @@
 ---
 name: writing
-description: 'Plain, direct writing for text that people read: commit messages, pull requests, READMEs, runbooks, MOPs, and other procedures, plus emails, chat or Slack messages, and summaries. Also edits a draft so it reads like a person wrote it, not an AI. Use it each time you write one, also in the middle of a coding task: before every git commit, including "commit this" or "save my work", when you draft or open a PR, when you update a README after a change, and when the user asks for a note or a message. Use it when asked to unslop, deslop, de-AI, humanize, shorten, tighten, or give alternatives for a draft or a passage. Use it even when the user does not name the format.'
+description: 'Plain, direct writing for text that people read: commit messages, pull requests, code comments, READMEs, runbooks, MOPs, and other procedures, plus emails, chat or Slack messages, and summaries. Also edits a draft so it reads like a person wrote it, not an AI. Use it each time you write one, also in the middle of a coding task: before every git commit, including "commit this" or "save my work", when you draft or open a PR, when you update a README after a change, and when the user asks for a note or a message. Use it when asked to unslop, deslop, de-AI, humanize, shorten, tighten, or give alternatives for a draft or a passage. Use it even when the user does not name the format.'
 ---
 
 # writing
@@ -105,6 +105,7 @@ The result is usually shorter than the draft. Give only the new text. List the t
 | A README | [readme.md](readme.md) |
 | A commit message | [commits.md](commits.md) |
 | A pull request | [prs.md](prs.md) |
+| A code comment or docstring | [comments.md](comments.md) |
 | A MOP, runbook, or other procedure | [procedures.md](procedures.md) |
 
 ## Before you finish

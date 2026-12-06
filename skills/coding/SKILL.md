@@ -39,13 +39,14 @@ Keep these when you make code smaller: validation at trust boundaries, error han
 - Report unrelated problems in your reply. Leave that code as it is.
 - Remove imports, variables and functions that your change made unused. Mention other dead code.
 
-## Comments
+## Comments, commits, and pull requests
 
-- Write a comment only for a reason that the code cannot show: a constraint, a workaround or a decision that is not obvious. Keep it to one line.
-- Put the history of a change in the commit message.
-- Follow the docstring convention of the project for public interfaces.
-- Keep the existing comments. Update a comment that your change makes wrong.
-- Before you finish, remove comment slop: comments that repeat the code, step narration and section banners. Also remove change notes ("added X") and commented-out code.
+For code comments, commit messages, pull requests, and READMEs, use a writing skill if one is installed. If none is installed, use these defaults:
+
+- Comments: write one only for a reason that the code cannot show, such as a constraint, a workaround, or a decision that is not obvious. Keep it to one line. Follow the docstring convention of the project, and update each comment that your change makes wrong. Remove comments that repeat the code, step narration, section banners, change notes, and commented-out code.
+- Commits: write one line in the Conventional Commits format, `<type>(<scope>): <what the change does>`. Start with a lowercase verb, keep it near 72 characters, and put unrelated changes in separate commits. Put the history of a change here, not in a comment.
+- Pull requests: use the commit format for the title. In the body, state the problem and the fix in one or two sentences, then list the changes and how you tested them. Say what you did not test.
+- READMEs: start with one sentence that says what the repo is, then the first command that a new user runs.
 
 ## Dependencies
 
@@ -85,7 +86,6 @@ Check each question below, and load every guide that applies. Front-end work oft
 
 ## Before you report
 
-- For a commit message, a pull request, a README change, or a note about the change, use the writing skill if it is installed.
 - Run the check. Claim only what you saw pass. If you could not run it, say so.
 - Read your diff. Remove abstractions with one use, duplicated logic, functions that only pass a call through, unclear names and comment slop.
 - End with one or two lines: what you skipped, what you did not check, each new dependency and each risk.
