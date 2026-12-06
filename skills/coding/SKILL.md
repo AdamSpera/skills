@@ -84,7 +84,7 @@ Check each question below, and load every guide that applies. Front-end work oft
 | Question | Load |
 |---|---|
 | Does the code run in a browser: HTML, CSS, or browser JavaScript? | [web.md](web.md) |
-| Does the change affect what a person sees, uses, or reads in an interface? | The `ui` skill, if it is installed |
+| Does the change affect what a person sees, uses, or reads in an interface? | The `ui-ux` skill, if it is installed |
 
 ## Before you report
 
