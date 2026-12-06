@@ -1,16 +1,18 @@
-# skills
+![skills](banner.png)
 
-Agent-agnostic skills for coding and writing.
+# Skills
+
+Agent-agnostic skills for coding, writing, and whataver else.
 
 ## Install
 
-Paste this into your agent:
+Copy and paste this into your agent:
 
 ````text
 Install all skills from https://github.com/AdamSpera/skills globally for yourself: run `npx -y skills add AdamSpera/skills -g --agent <your-agent-name> -y`. If it fails and Node.js is installed, fix the cause and retry once, then stop and show me the error if it still fails. If Node.js is not installed, download the repo and copy each folder in its `skills/` folder, with all its files, into your global skills folder. Then check that each skill has a `SKILL.md`, and tell me what you installed, where, and if I need a new session.
 ````
 
-## Skills
+## Content
 
 | Skill | Does | Credit |
 |---|---|---|
