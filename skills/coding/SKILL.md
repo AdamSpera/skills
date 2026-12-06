@@ -1,6 +1,8 @@
 ---
 name: coding
 description: Writes, edits, fixes, refactors, and reviews code in any language or area, such as web, applications, scripts, and infrastructure, with the smallest complete change, few dependencies, real tests, and few comments. Includes area guides, such as web. Use for any task that writes or changes code, adds a package, or reviews a diff.
+metadata:
+  source: https://github.com/AdamSpera/skills/tree/main/skills/coding
 ---
 
 # coding

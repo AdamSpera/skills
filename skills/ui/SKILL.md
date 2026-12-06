@@ -1,6 +1,8 @@
 ---
 name: ui
 description: Designs, builds, fixes, and reviews anything people see and use in an interface, such as web pages, app screens, dashboards, components, charts, and UI copy, so that it looks made for its product. Use it each time you design, build, restyle, fix, or review UI, on any platform or framework, even when the user does not ask for design help. If the task changes code, also load any coding skill that is installed.
+metadata:
+  source: https://github.com/AdamSpera/skills/tree/main/skills/ui
 ---
 
 # ui
