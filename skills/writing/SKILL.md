@@ -4,7 +4,6 @@ description: 'Use whenever you are about to write something that another person 
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/writing
   install: npx -y skills@latest add AdamSpera/skills --skill writing -g -y
-  related: AdamSpera/skills/ui
 ---
 
 # writing

@@ -4,7 +4,7 @@ description: Creates and improves agent skills (SKILL.md files) that are short, 
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/create-skill
   install: npx -y skills@latest add AdamSpera/skills --skill create-skill -g -y
-  related: AdamSpera/skills/writing
+  related: AdamSpera/skills/coding, AdamSpera/skills/writing
 ---
 
 # create-skill
