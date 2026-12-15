@@ -3,6 +3,7 @@ name: hex
 description: Reads Hex meeting transcripts, live or finished, with the `hex` command. Lists recorded meetings, searches them, follows a call that is still being recorded, and finds the folders where Hex saves them. Not for calendars or scheduling. Use when the user mentions Hex, a transcript, a meeting or call recording, "what did they just say", "I'm on a call", "check the transcript", or last week's meeting, and also when you need context from a meeting to answer well.
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/hex
+  install: npx -y skills@latest add AdamSpera/skills --skill hex -g -y
 ---
 
 # hex

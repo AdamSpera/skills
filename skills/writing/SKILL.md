@@ -3,6 +3,8 @@ name: writing
 description: 'Use whenever you are about to write something that another person will read, however short it is and whatever else you are doing. That includes everything on GitHub: commit messages, PR titles and descriptions, PR comments, review comments, replies, issues, issue comments, release notes, and READMEs. It also includes runbooks, MOPs, docs, code comments, emails, chat messages and summaries for other people, and any request to unslop, humanize, shorten, tighten, reword, or give alternatives for a draft. It is easiest to miss deep in a coding or troubleshooting session, when the user adds a quick "commit this" or "leave a comment on the PR", so load it then too, alongside any coding skill. Assistant chat replies to the user do not need it.'
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/writing
+  install: npx -y skills@latest add AdamSpera/skills --skill writing -g -y
+  related: AdamSpera/skills/ui
 ---
 
 # writing

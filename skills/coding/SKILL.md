@@ -3,6 +3,8 @@ name: coding
 description: 'Use for any task that writes, changes, debugs, or reviews code, however small it is and whatever the language. That includes new features, bug fixes, refactors, tests, scripts, config, infrastructure as code, adding or updating a package, and reviewing a diff or pull request. It keeps each change small and complete, with few dependencies, real tests, and few comments.'
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/coding
+  install: npx -y skills@latest add AdamSpera/skills --skill coding -g -y
+  related: AdamSpera/skills/ui, AdamSpera/skills/writing
 ---
 
 # coding

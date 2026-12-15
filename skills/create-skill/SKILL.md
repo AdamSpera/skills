@@ -3,6 +3,8 @@ name: create-skill
 description: Creates and improves agent skills (SKILL.md files) that are short, flexible, and plain. Researches the user's source and widely used skills, writes in a minimal style, and edits the draft until it reads like a person wrote it. Use when the user wants to create, write, rewrite, review, or test a skill, a SKILL.md, or other agent instructions.
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/create-skill
+  install: npx -y skills@latest add AdamSpera/skills --skill create-skill -g -y
+  related: AdamSpera/skills/writing
 ---
 
 # create-skill
@@ -42,7 +44,7 @@ If the scope is clear, draft in the same reply, and say in a few lines what you 
 
 - `name`: lowercase kebab-case, the same as the folder.
 - `description`: third person. Say what the skill does, then "Use when..." with the words that a user types. Spend time on it, because the description decides when the skill loads, and make it a little pushy, since agents use skills less often than they should.
-- Match other fields that the user's skills use, such as `metadata.source` with the skill's URL in the repo.
+- Match other fields that the user's skills use, such as `metadata.source` with the skill's URL in the repo, `metadata.install` with the command that installs only that skill, and `metadata.related` with the skills it works with, such as `<owner>/<repo>/<skill>`. Keep the install command out of the body, because the agent reads the body each time the skill loads.
 
 ### Body
 
