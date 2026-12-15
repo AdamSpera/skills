@@ -8,9 +8,11 @@ Agent-agnostic skills for coding, writing, and whatever else.
 
 Copy and paste this into your agent:
 
-````text
-Install the skills from https://github.com/AdamSpera/skills globally for every coding agent on this computer. Run `env -i PATH="$PATH" HOME="$HOME" npx -y skills@latest add AdamSpera/skills -g -y`. Without the clean environment, the installer sees only the agent that runs it. If the command fails and Node.js is installed, fix the cause and try once more. If it fails again, stop and show me the error. If Node.js is not installed, download the repo. Copy each folder in its `skills/` folder into `~/.agents/skills/` and into the skills folder of each other agent you find, such as `~/.claude/skills/`. Then run `npx -y skills@latest list -g`. Tell me which skills it shows, and that they will be triggered automatically as needed.
-````
+```text
+Read https://raw.githubusercontent.com/AdamSpera/skills/main/INSTALL.md and follow it to set up AdamSpera/skills.
+```
+
+Or run `npx skills@latest add AdamSpera/skills -g` and pick them yourself.
 
 ## Content
 
