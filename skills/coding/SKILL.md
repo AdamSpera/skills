@@ -1,6 +1,6 @@
 ---
 name: coding
-description: Writes, edits, fixes, refactors, and reviews code in any language or area, such as web, applications, scripts, and infrastructure, with the smallest complete change, few dependencies, real tests, and few comments. Includes area guides, such as web. Use for any task that writes or changes code, adds a package, or reviews a diff.
+description: 'Use for any task that writes, changes, debugs, or reviews code, however small it is and whatever the language. That includes new features, bug fixes, refactors, tests, scripts, config, infrastructure as code, adding or updating a package, and reviewing a diff or pull request. It keeps each change small and complete, with few dependencies, real tests, and few comments.'
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/coding
 ---
@@ -12,6 +12,7 @@ Use these defaults with judgment. A small task needs less.
 ## Before you write
 
 - Read the code that the task touches. Find each place the change must reach: callers, tests, fixtures, config and exports.
+- Check [Areas](#areas), and load each guide or skill that applies before you start.
 - State your assumptions. Ask only when two readings of the task give different code.
 - Know how you will prove that the change works: a test, a command or a check.
 
@@ -41,13 +42,14 @@ Keep these when you make code smaller: validation at trust boundaries, error han
 - Report unrelated problems in your reply. Leave that code as it is.
 - Remove imports, variables and functions that your change made unused. Mention other dead code.
 
-## Comments, commits, and pull requests
+## Writing
 
-For code comments, commit messages, pull requests, and READMEs, use a writing skill if one is installed. If none is installed, use these defaults:
+Before you write words that another person will read, load any installed writing skill, even if it's only one line and you're deep in the task. That includes commit messages, PR titles and descriptions, PR comments, review comments, replies, issues, issue comments, release notes, READMEs, docs, runbooks, and code comments. If none is installed, use these defaults:
 
 - Comments: write one only for a reason that the code cannot show, such as a constraint, a workaround, or a decision that is not obvious. Keep it to one line. Follow the docstring convention of the project, and update each comment that your change makes wrong. Remove comments that repeat the code, step narration, section banners, change notes, and commented-out code.
 - Commits: write one line in the Conventional Commits format, `<type>(<scope>): <what the change does>`. Start with a lowercase verb, keep it near 72 characters, and put unrelated changes in separate commits. Put the history of a change here, not in a comment.
 - Pull requests: use the commit format for the title. In the body, state the problem and the fix in one or two sentences, then list the changes and how you tested them. Say what you did not test.
+- Issues, comments, and replies: put the answer or the problem first, then the facts that support it.
 - READMEs: start with one sentence that says what the repo is, then the first command that a new user runs.
 
 ## Dependencies
@@ -84,7 +86,7 @@ Check each question below, and load every guide that applies. Front-end work oft
 | Question | Load |
 |---|---|
 | Does the code run in a browser: HTML, CSS, or browser JavaScript? | [web.md](web.md) |
-| Does the change affect what a person sees, uses, or reads in an interface? | The `ui` skill, if it is installed |
+| Does the change affect what a person sees, uses, or reads in an interface? | Any installed UI skill |
 
 ## Before you report
 
