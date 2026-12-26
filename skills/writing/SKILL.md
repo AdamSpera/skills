@@ -24,12 +24,12 @@ Treat these as defaults and use your judgment when the task or the reader needs 
 - Use the active voice, and name who does the action.
 - Use common words, such as "use" in place of "utilize".
 - Once you pick a term, keep it, because a new word makes the reader think of a new thing.
-- Give a fact, a number, or an example in place of an adjective.
+- Use a fact or an example to support a claim. Keep exact figures, but let the reader's question determine which detail comes first.
 - Use the Oxford comma: "A, B, and C".
 
 | Choppy | Connected |
 |---|---|
-| The upgrade is done. Both switches are on the new release. One vPC peer was slow to come up. It is stable now. | The upgrade is done and both switches are on the new release. One vPC peer was slow to come up, but it's been stable since. |
+| The build failed on 2 of the 12 phones we tested. Both affected devices ran iOS 18. The cause is unknown. | The build failed on 2 of the 12 phones we tested. They were both on iOS 18, but we haven't worked out what went wrong yet. |
 | The script reads the config. It checks each key. Missing keys stop the build. | The script checks each key in the config and stops the build if one is missing. |
 
 Numbered steps, table cells, and commit messages can stay short, because the reader is following or scanning them.
@@ -56,16 +56,16 @@ Numbered steps, table cells, and commit messages can stay short, because the rea
 The default voice is plain, direct, and calm.
 
 - Write like a colleague who explains things well, with some warmth and a level tone.
-- A line of personality, such as "Now for the fun part.", is good if you use it rarely.
-- In a draft message to a person, start with their name, then state the position and the facts that matter. Answer each question and stop there.
-- Informal text, such as chat or comments, is often human already, so keep its slang, fragments, and lowercase.
+- Keep humor and informal phrasing that fit the exchange. Don't add jokes, slang, or a stock opener to sound friendly.
+- Answer the person's questions. Use their name where a greeting fits, and ask a follow-up only if you need an answer.
+- Capitalize sentences and the pronoun "I" when drafting or editing, including in chats and comments. Keep lowercase if requested or required by the format. Use contractions where they sound natural.
 - If the user has a voice profile, such as a `VOICE.md` file, follow it before these defaults. If they have earlier writing, match its voice.
 
 ## AI tells
 
 Check all prose for these patterns, which start with the strongest. Fix tells 1 to 6 whenever you see them, and fix a weaker one only when another tell is near it.
 
-1. **Choppy cadence.** Short sentence after short sentence, each with one fact and a period. Join the ones that belong together, as in the table above.
+1. **Choppy cadence.** If each sentence reads like a separate report, carry the thought forward. Use "it" or "they" when the reference is clear. Keep a qualification with the claim it limits, especially when reporting what a test covered.
 2. **Not X but Y.** The contrast only adds weight, so state Y.
 3. **One-line closers.** A short dramatic line repeats the point. Remove it.
 4. **Sayings that sound deep.** Remove them, or replace them with the fact.
@@ -83,7 +83,7 @@ Check all prose for these patterns, which start with the strongest. Fix tells 1 
 16. **Copula dodges.** "serves as", "stands as", "boasts", and "features". Say "is" or "has".
 17. **False ranges.** "From X to Y" where X and Y are not on a real scale. List the items.
 18. **Abstract metaphor nouns.** substrate, paradigm, flywheel, north star, wedge, and figurative harness, surface, vector, or primitive. Use the concrete word.
-19. **Filler and hedges.** "In order to" becomes "to". Delete "it is important to note that", and use one hedge at most.
+19. **Filler and hedges.** Cut empty lead-ins and stacked qualifiers. "Might possibly" becomes "might". Keep words that show uncertainty or distinguish a suggestion from a decision.
 20. **Praise openers.** "You're absolutely right" and "Great point". Respond directly.
 21. **Typography.** Use straight quotes, and spell out arrows (→) and shorthand.
 
@@ -105,9 +105,9 @@ Pick the mode from the request, with unslop as the default.
 1. Read all of the text and mark the tells, strongest first.
 2. Rewrite it, keeping every fact, name, number, version, command, and link.
 3. Check that no fact is lost or changed, then look again for tells 1, 2, 3, 7, 8, and 13, because they most often survive a rewrite.
-4. Read it aloud. If you keep stopping at periods, join some sentences, and if a paragraph still sounds generated, rewrite it around its main point.
+4. Read the paragraph aloud. If it sounds like a list, check how each thought leads to the next. Don't imply a cause just to connect two facts.
 
-The result is usually shorter than the draft. Give only the new text, and list the tells that you fixed only if the user asks. Keep the target format: in GitHub comments, put each paragraph on one line, and in plain text, leave out Markdown. Don't change code blocks, inline code, paths, commands, or link targets.
+Give only the new text, and list the tells that you fixed only if the user asks. Keep the target format: in GitHub comments, put each paragraph on one line, and in plain text, leave out Markdown. Don't change code blocks, inline code, paths, commands, or link targets.
 
 ## Document types
 

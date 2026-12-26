@@ -6,7 +6,15 @@ Use the commit format from [commits.md](commits.md). With a squash merge, the ti
 
 ## Small change
 
-A small change has one purpose and changes about 20 lines or fewer. Write one or two sentences that state the problem and the fix. Then add two or three bullets, with no headings. Make the last bullet say how you tested it, or that you did not.
+For a small change, explain the problem and the fix in a short paragraph. Use bullets if there are separate changes to scan. Report the result and any limits on test coverage in the same sentence. If you skipped testing, say so.
+
+````markdown
+Reopening a draft after switching inboxes changed the sending account. The composer now uses the account saved with the draft and falls back to the current inbox for older drafts that don't have one.
+
+Both cases passed in the simulator, but I haven't tested them on a device yet.
+````
+
+When the change has several rules, list them separately.
 
 ````markdown
 The price API drops about 1 in 200 requests with a connection reset, and each drop fails the whole order.
