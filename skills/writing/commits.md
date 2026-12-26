@@ -1,8 +1,8 @@
 # Commit messages
 
-This applies each time you commit, also when the user only says "commit this" or "save my work".
+Use this format for drafts, revisions, and actual commits. Follow a different format only if the user, a local `AGENTS.md`, or a more specific project skill explicitly asks for one. Use `git log` for context only.
 
-By default, write one line in the Conventional Commits format:
+Write one line in the Conventional Commits format:
 
     <type>(<scope>): <what the change does>
 
@@ -14,7 +14,6 @@ By default, write one line in the Conventional Commits format:
 - End without a period. Put the reason in the pull request, not in a commit body.
 - For a breaking change, put `!` before the colon.
 - Put two unrelated changes in two commits.
-- If the repo uses a different format, follow the repo.
 
 ```
 feat(coding): add coding skill for small changes, few dependencies, and real tests

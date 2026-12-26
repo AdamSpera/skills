@@ -1,6 +1,6 @@
 ---
 name: writing
-description: 'Use whenever you are about to write something that another person will read, however short it is and whatever else you are doing. That includes everything on GitHub: commit messages, PR titles and descriptions, PR comments, review comments, replies, issues, issue comments, release notes, and READMEs. It also includes runbooks, MOPs, docs, code comments, emails, chat messages and summaries for other people, and any request to unslop, humanize, shorten, tighten, reword, or give alternatives for a draft. It is easiest to miss deep in a coding or troubleshooting session, when the user adds a quick "commit this" or "leave a comment on the PR", so load it then too, alongside any coding skill. Assistant chat replies to the user do not need it.'
+description: 'Use for every commit message, including "draft a commit message", "commit this", and "commit and push". Read SKILL.md and commits.md in full before drafting. Use whenever you are about to write something that another person will read, however short it is and whatever else you are doing. That includes everything on GitHub: commit messages, PR titles and descriptions, PR comments, review comments, replies, issues, issue comments, release notes, and READMEs. It also includes runbooks, MOPs, docs, code comments, emails, chat messages and summaries for other people, and any request to unslop, humanize, shorten, tighten, reword, or give alternatives for a draft. Use it alongside coding skills, even for a short follow-up. Ordinary chat replies are exempt, but drafts in chat still count.'
 metadata:
   source: https://github.com/AdamSpera/skills/tree/main/skills/writing
   install: npx -y skills@latest add AdamSpera/skills --skill writing -g -y
@@ -8,7 +8,21 @@ metadata:
 
 # writing
 
-Treat these as defaults and use your judgment when the task or the reader needs something else. Short text needs less of this.
+Read this file in full. When the task changes, check the table again and read the matching guide in full before writing. If the output cuts off, read the missing lines.
+
+## Document types
+
+| To write | Read |
+|---|---|
+| A README | [readme.md](readme.md) |
+| A commit message | [commits.md](commits.md) |
+| A pull request | [prs.md](prs.md) |
+| A code comment or docstring | [comments.md](comments.md) |
+| A MOP, runbook, or other procedure | [procedures.md](procedures.md) |
+
+For commit messages, including drafts in chat, use the one-line Conventional Commits format in [commits.md](commits.md). Only an explicit format instruction from the user, a local `AGENTS.md`, or a more specific project skill overrides it. Git history alone never does.
+
+Use your judgment with the prose advice below. Short text needs less of it.
 
 ## Write for the reader
 
@@ -108,16 +122,6 @@ Pick the mode from the request, with unslop as the default.
 4. Read the paragraph aloud. If it sounds like a list, check how each thought leads to the next. Don't imply a cause just to connect two facts.
 
 Give only the new text, and list the tells that you fixed only if the user asks. Keep the target format: in GitHub comments, put each paragraph on one line, and in plain text, leave out Markdown. Don't change code blocks, inline code, paths, commands, or link targets.
-
-## Document types
-
-| To write | Read |
-|---|---|
-| A README | [readme.md](readme.md) |
-| A commit message | [commits.md](commits.md) |
-| A pull request | [prs.md](prs.md) |
-| A code comment or docstring | [comments.md](comments.md) |
-| A MOP, runbook, or other procedure | [procedures.md](procedures.md) |
 
 ## Before you finish
 
