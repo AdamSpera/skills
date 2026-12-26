@@ -18,7 +18,7 @@ Or run `npx skills@latest add AdamSpera/skills -g` and pick them yourself.
 
 | Skill | Does | Credit |
 |---|---|---|
-| `coding` | Writes and reviews code in any language or area, with small, complete changes, few dependencies, real tests, and few comments. | Based on [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), and [mattpocock/skills](https://github.com/mattpocock/skills). Includes [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) for web work. |
+| `coding` | Writes and reviews code in any language or area, with small, complete changes, few dependencies, real tests, and few comments. | Based on [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), and [mattpocock/skills](https://github.com/mattpocock/skills). |
 | `create-skill` | Creates and improves agent skills that are short, flexible, and plain, with research, writing passes, and optional testing. | Original. |
 | `hex` | Reads Hex meeting transcripts, live or finished, so the agent can answer from a call. | Original. |
 | `ui` | Designs, builds, and reviews interfaces for any platform, with plain styles and clear text. | Based on [birep's LLM UI smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) and [cyxzdev/Uncodixfy](https://github.com/cyxzdev/Uncodixfy) |
