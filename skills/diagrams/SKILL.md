@@ -9,7 +9,7 @@ metadata:
 
 # diagrams
 
-For a new diagram, create two static options by default. Follow the user's requested count and format. For edits, work on the chosen version and preserve its style unless asked to change it. For a review, report what you found and how to fix it.
+By default, create two distinct static diagrams for each concept. Each should be ready to publish on its own. Follow the user's requested count and format. For edits, work on the chosen version and preserve its style unless asked to change it. For a review, report what you found and how to fix it.
 
 When available, use a UI skill for layout, a writing skill for labels, and a coding skill when writing code.
 
@@ -34,7 +34,7 @@ For example, if an agent loads skills on demand, show the skill description insi
 - Use familiar symbols. For a simple network, draw recognizable devices with names below. When ports and values compete for space, use simple shapes with names inside.
 - Group with space. Draw a box only when the boundary matters. Use white backgrounds and unfilled shapes. Skip tinted panels, shadows, gradients, decorative icons, and dot separators.
 - Label things directly. Skip opening questions and takeaway titles. Center a useful calculation below the figure in the accent color. For example, label the links Inbound and Outbound and put `64 − 1 = 63` below the router.
-- Use Inter for labels and JetBrains Mono for technical values and code. Check that the fonts load. If necessary, use system equivalents and mention the substitution.
+- Use Inter for labels and JetBrains Mono for technical values and code. Check that the fonts load. If necessary, use system equivalents.
 
 | Palette | Text and outlines | Secondary labels and links | Accent |
 |---|---|---|---|
@@ -62,5 +62,10 @@ Create an animation only if the user explicitly asks for a GIF or animation. Ani
 
 - Render at the intended size and at phone width for web use. Check centering, spacing, arrow endpoints, overlaps, clipping, and font substitutions. Cut detail before shrinking text. Render again after fixes.
 - Trace the flow and check values against the source. Hide the caption. Can you still see the point?
-- Unless the user specifies a format, deliver each still as an editable SVG with a `viewBox` and a short `<desc>`, plus a PNG preview. Keep the images noninteractive. Say which checks you couldn't run.
-- When presenting options, show the previews in the reply. Label them A and B outside the artwork, briefly explain the difference, and ask which one the user prefers.
+- Unless the user specifies a format, export each still as an editable SVG with a `viewBox` and a short `<desc>`, plus a full-resolution PNG. Keep the images noninteractive.
+
+## Present the diagrams
+
+- Show each image at full width, one below the next. Only combine alternatives into one image if the user asks.
+- Give each option a short heading outside the artwork, such as `1A. Packet path` or `1B. Address changes`. Link its PNG and SVG directly below it.
+- Lead with the diagrams. Skip the walkthrough of skills, style guides and routine checks in updates and replies. Mention limitations that affect how the user can use the files.
